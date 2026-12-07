@@ -13,8 +13,8 @@ marketing:
   seo:
     site_type: Person
     local_business_type: 'research'
-    org_name: 'Kempner Institute'
-    description: 'Personal website of Binxu Wang, a Neuroscience and AI researcher at Kempner, Harvard University.'
+    org_name: 'Janelia Research Campus, HHMI'
+    description: 'Personal website of Binxu Wang, Group Leader at HHMI Janelia Research Campus, working on generative models and visual neuroscience.'
     twitter: 'wangbinxu'
   analytics:
     # google_analytics: 'G-D21CTEBVDR'

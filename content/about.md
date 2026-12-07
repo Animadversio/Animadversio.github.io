@@ -38,7 +38,7 @@ sections:
         Generative Models x Visual Neuroscience
       subtitle: ''
       text: |-
-        I'm a research fellow at Kempner Institute for the Study of Natural and Artificial Intelligence at Harvard University, 
+        I'm a Group Leader at [HHMI Janelia Research Campus](https://www.janelia.org/) (AI@HHMI & Theory@HHMI). Previously, I was a Kempner Research Fellow at Harvard University.
         
         I work at the intersection of generative model and visual neuroscience -- generating images from the brain, and dissecting how generative models actually work. I combine theory and experiments, with a toolkit spanning geometry, interpretability, and optimization. 
 

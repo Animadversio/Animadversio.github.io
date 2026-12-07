@@ -20,18 +20,18 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Research Fellow
+role: Group Leader
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Kempner Institute at Harvard University
-    url: https://kempnerinstitute.harvard.edu/
+  - name: Janelia Research Campus, HHMI
+    url: https://www.janelia.org/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:binxu.wang@wustl.edu'
+    url: 'mailto:wangb6@janelia.hhmi.org'
     label: E-mail Me
   - icon: brands/x
     url: https://x.com/wangbinxu
@@ -54,11 +54,15 @@ interests:
 
 education:
   - area: PhD in Neuroscience
-    institution: Washington University | Harvard Medical School
+    institution: Washington University in St. Louis
     date_start: 2018-09-01
     date_end: 2023-09-01
     summary: |
-      Thesis on the Geometry of Neural Tuning Landscape on Generative Image Manifolds. Adviced by [Prof. Carlos R. Ponce](https://ponce.hms.harvard.edu/). 
+      Dissertation: *Charting the Landscape of Ventral Stream Neural Code on Generative Image Manifolds*. Advised by [Prof. Carlos R. Ponce](https://ponce.hms.harvard.edu/).
+
+      Committee: Timothy Holy (chair), Gaia Tavoni, Gabriel Kreiman, Dennis Barbour.
+
+      Research based at the Department of Neurobiology, Harvard Medical School, from 2021, following the relocation of the thesis lab.
     button:
       text: 'Read Thesis'
       url: "https://binxuw.scholars.harvard.edu/sites/g/files/omnuum11221/files/dissertationdraft_landscape_geometry_final_final.pdf"
@@ -78,8 +82,7 @@ education:
     date_start: 2013-09-01
     date_end: 2018-07-01
     summary: |
-      GPA: 3.78/4.0
-      
+      Advised by Prof. Louis Letian Tao.
 
 
 # Courses included:
@@ -90,12 +93,19 @@ education:
 
 
 work:
+  - position: Group Leader, AI@HHMI & Theory@HHMI
+    company_name: Janelia Research Campus, Howard Hughes Medical Institute
+    company_url: 'https://www.janelia.org/'
+    company_logo: ''
+    date_start: 2026-11-01
+    date_end: ''
+    summary: 
   - position: Kempner Research Fellow
     company_name: Kempner Institute for the Study of Natural and Artificial Intelligence at Harvard University
     company_url: 'https://kempnerinstitute.harvard.edu/'
     company_logo: ''
     date_start: 2023-10-01
-    date_end: ''
+    date_end: 2026-09-30
     summary: 
   # - position: Backend Software Engineer
   #   company_name: X
@@ -186,6 +196,4 @@ awards:
 
 ## About Me
 
-I'm currently in transition. Please contact me at [binxu.wang@wustl.edu](mailto:binxu.wang@wustl.edu).
-
-[Binxu Wang](https://gsas.harvard.edu/news/frontier-intelligence) is a research fellow at Kempner Institute. Her research interests include visual neuroscience, generative models, and science of AI. She uses tools from AI to study neural system, and uses method of neuroscience to dissect AI system. 
+[Binxu Wang](https://gsas.harvard.edu/news/frontier-intelligence) is a Group Leader at [HHMI Janelia Research Campus](https://www.janelia.org/), part of the AI@HHMI and Theory@HHMI initiatives. Previously, she was a Kempner Research Fellow at Harvard University. Her research interests include visual neuroscience, generative models, and science of AI. She uses tools from AI to study neural system, and uses method of neuroscience to dissect AI system. 
