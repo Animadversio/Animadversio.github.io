@@ -17,4 +17,5 @@ tags:
 - Reinforcement Learning
 - Science of AI
 - Theory
+- Geometry
 ---
