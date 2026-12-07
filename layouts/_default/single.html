@@ -45,10 +45,23 @@
             {{ $avatar = $avatar.Process "Fill 50x50 Center webp" }}
             <img src="{{ $avatar.RelPermalink }}" alt="{{ $author_page.Title }}" class="inline-block h-4 w-4 rounded-full border border-current" loading="lazy" />
             {{ end }}
-            <div {{if $author_page.Params.website}}class="group-hover:underline"{{end}}>{{ $author_page.Title }}</div>
+            <div {{if $author_page.Params.website}}class="group-hover:underline"{{end}}>{{ $author_page.Title }}
+              {{- with $.Params.author_notes }}{{ if lt $i (len .) }}{{ with (index . $i) }}{{ partial "functions/author_note_sup" . }}{{ end }}{{ end }}{{ end -}}
+            </div>
           </div>
           {{ with $author_page.Params.website }}
           </a>
+          {{ end }}
+        {{ end }}
+
+        {{/* Legend for author note symbols (e.g. † Equal contribution · § Corresponding author) */}}
+        {{ with .Params.author_notes }}
+          {{ $all := delimit . " " }}
+          {{ $legend := slice }}
+          {{ if in $all "†" }}{{ $legend = $legend | append "† Equal contribution" }}{{ end }}
+          {{ if in $all "§" }}{{ $legend = $legend | append "§ Corresponding author" }}{{ end }}
+          {{ with $legend }}
+          <span class="text-xs" style="flex-basis:100%;order:99;margin-top:0.25rem;">{{ delimit . " · " }}</span>
           {{ end }}
         {{ end }}
 

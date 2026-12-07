@@ -3,6 +3,10 @@ title: An Analytical Theory of Spectral Bias in the Learning Dynamics of Diffusi
 authors:
 - Binxu Wang
 - Cengiz Pehlevan
+
+author_notes:
+- "§ Corresponding author"
+- ""
 date: '2025-03-01'
 publishDate: '2025-08-08T05:00:23.711084Z'
 publication_types:

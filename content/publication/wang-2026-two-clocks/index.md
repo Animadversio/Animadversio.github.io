@@ -4,6 +4,11 @@ authors:
 - Binxu Wang
 - Emma Lucia Byrnes Finn
 - Bingbin Liu
+
+author_notes:
+- "§ Corresponding author"
+- ""
+- ""
 date: '2026-12-01'
 publishDate: '2026-05-11T00:00:00Z'
 publication_types:

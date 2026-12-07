@@ -4,6 +4,11 @@ authors:
 - Binxu Wang
 - Jingxuan Fan
 - Xu Pan
+
+author_notes:
+- "†§ Equal contribution; corresponding author"
+- "† Equal contribution"
+- "† Equal contribution"
 date: '2026-06-01'
 publishDate: '2026-04-01T00:00:00Z'
 publication_types:

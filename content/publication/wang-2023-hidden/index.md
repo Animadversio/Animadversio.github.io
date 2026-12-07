@@ -3,6 +3,10 @@ title: The hidden linear structure in score-based models and its application
 authors:
 - Binxu Wang
 - John J Vastola
+
+author_notes:
+- "§ Corresponding author"
+- ""
 date: '2023-11-01'
 publishDate: '2025-08-08T05:00:23.722837Z'
 publication_types:

@@ -1,0 +1,6 @@
+{{/* Render one author note (e.g. "† Equal contribution") as a superscript symbol with a tooltip. */}}
+{{- $note := . -}}
+{{- $sym := replaceRE `^([^\p{L}\p{N}\s]+).*$` "$1" $note -}}
+{{- if eq $sym $note }}{{ $sym = "*" }}{{ end -}}
+<sup class="author-note ml-px cursor-help" title="{{ $note }}">{{ $sym }}</sup>
+{{- /**/ -}}

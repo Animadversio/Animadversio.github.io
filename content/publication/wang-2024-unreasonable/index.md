@@ -4,6 +4,10 @@ title: The Unreasonable Effectiveness of Gaussian Score Approximation for Diffus
 authors:
 - Binxu Wang
 - John J Vastola
+
+author_notes:
+- "§ Corresponding author"
+- ""
 date: '2024-12-01'
 publishDate: '2025-08-08T05:00:23.716920Z'
 publication_types:

@@ -5,6 +5,11 @@ authors:
 - Binxu Wang
 - Jiaqi Shang
 - Haim Sompolinsky
+
+author_notes:
+- "§ Corresponding author"
+- ""
+- ""
 date: '2024-11-01'
 publishDate: '2025-08-08T05:00:23.692834Z'
 publication_types:
