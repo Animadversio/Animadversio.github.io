@@ -1,6 +1,5 @@
 ---
-title: An analytical theory of power law spectral bias in the learning dynamics of
-  diffusion models
+title: An Analytical Theory of Spectral Bias in the Learning Dynamics of Diffusion Models
 authors:
 - Binxu Wang
 - Cengiz Pehlevan

@@ -1,14 +1,14 @@
 ---
-title: A Random Matrix Perspective on the Consistency of Diffusion Models
+title: A Random Matrix Theory Perspective on the Consistency of Diffusion Models
 authors:
 - Binxu Wang
 - Jacob A. Zavatone-Veth
 - Cengiz Pehlevan
-date: '2026-01-01'
+date: '2026-07-07'
 publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - article-journal
-publication: '*International Conference on Machine Learning (ICML) 2026 (spotlight, top 2.2%)*'
+publication: '*International Conference on Machine Learning (ICML) 2026 (oral, Outstanding Paper Honorable Mention)*'
 
 url_pdf: https://arxiv.org/abs/2602.02908
 

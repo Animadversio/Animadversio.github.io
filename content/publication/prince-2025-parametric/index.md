@@ -1,18 +1,30 @@
 ---
-title: Parametric control along the encoding axes of IT neurons uncovers hidden differences
-  in model-brain alignment
+title: Parametric Neural Control Differentiates Top Neural Network Models of Primate Visual Cortex
 authors:
-- Jacob S Prince
+- Jacob S. Prince
 - Binxu Wang
-- Akshay V Jagadeesh
 - Thomas Fel
-- Emily Lo
-- George A Alvarez
-- Margaret S Livingstone
+- Akshay V. Jagadeesh
+- Parisa A. Vaziri
+- George A. Alvarez
+- Margaret S. Livingstone
 - Talia Konkle
-date: 2025-08-01
-publishDate: '2025-08-08T05:00:23.746950Z'
+
+author_notes:
+- "† Equal contribution"
+- "† Equal contribution"
+
+date: '2026-08-16'
+publishDate: '2026-08-16T00:00:00Z'
 publication_types:
 - article-journal
-draft: true
+publication: '*bioRxiv*'
+
+url_pdf: 'https://doi.org/10.64898/2026.08.16.745063'
+doi: '10.64898/2026.08.16.745063'
+
+tags:
+- Visual Neuroscience
+- NeuroAI
+- Feature Accentuation
 ---

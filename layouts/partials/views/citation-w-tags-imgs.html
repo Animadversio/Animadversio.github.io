@@ -45,7 +45,13 @@
     {{ $pub_lower := lower $pub }}
     {{ $award_icon := "" }}
     {{ $award_text := "" }}
-    {{ if findRE `highlight` $pub_lower }}
+    {{ if findRE `outstanding paper` $pub_lower }}
+      {{ $award_icon = "🏆" }}
+      {{ $award_text = cond (findRE `honorable` $pub_lower) "Outstanding Paper Honorable Mention" "Outstanding Paper Award" }}
+      {{ if findRE `\boral\b` $pub_lower }}
+        {{ $award_text = printf "Oral · %s" $award_text }}
+      {{ end }}
+    {{ else if findRE `highlight` $pub_lower }}
       {{ $award_icon = "🌟" }}
       {{ $award_text = "Highlight" }}
       {{ if findRE `top\s*[\d.]+%` $pub_lower }}

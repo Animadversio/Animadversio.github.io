@@ -4,10 +4,10 @@ title: Feature accentuation along the encoding axes of IT neurons uncovers hidde
 authors:
 - Jacob S Prince
 - Binxu Wang
-- Akshay V Jagadeesh
+- Akshay V. Jagadeesh
 - Thomas Fel
 - Emily Lo
-- George A Alvarez
+- George A. Alvarez
 - Margaret S Livingstone
 - Talia Konkle
 date: '2025-05-12'
@@ -21,4 +21,6 @@ tags:
 - NeuroAI
 - Neuron Modelling
 - Digital Twins
+# Superseded by the bioRxiv paper (prince-2025-parametric)
+draft: true
 ---
